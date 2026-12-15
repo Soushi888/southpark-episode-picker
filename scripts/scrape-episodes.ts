@@ -25,7 +25,7 @@ const WIKI_BASE =
   "https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext&format=json&page=";
 
 const SEASON_PAGES = Array.from(
-  { length: 28 },
+  { length: 29 },
   (_, i) => `South_Park_season_${i + 1}`,
 );
 
