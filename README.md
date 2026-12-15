@@ -1,6 +1,6 @@
 # South Park Random Episode Picker
 
-A static SPA that picks a random South Park episode from all 338 episodes across 29 seasons. Filter by season range, characters, and tags. Seen episodes are tracked in `localStorage`.
+A static SPA that picks a random South Park episode from all 344 episodes across 29 seasons. Filter by season range, characters, and tags. Seen episodes are tracked in `localStorage`.
 
 **Live:** https://soushi888.github.io/southpark-episode-picker/
 
