@@ -6,7 +6,7 @@
   import { filterStore } from '$lib/stores/filters.svelte'
   import { pickEpisode } from '$lib/picker'
   import { encodeFilters, decodeFilters } from '$lib/url-state'
-  import type { Episode } from '$lib/types'
+  import { MAX_SEASON, type Episode } from '$lib/types'
   import episodesData from '$lib/data/episodes.json'
   import EpisodeCard from '$lib/components/EpisodeCard.svelte'
   import RandomPicker from '$lib/components/RandomPicker.svelte'
@@ -83,7 +83,7 @@
           <p class="text-6xl animate-bounce" style="animation-duration: 2s">🎲</p>
           <div>
             <p class="font-bold text-lg text-white/60">Spin the wheel</p>
-            <p class="text-sm text-white/40 mt-1">{filterStore.count} episodes across 28 seasons<br>ready to be discovered</p>
+            <p class="text-sm text-white/40 mt-1">{filterStore.count} episodes across {MAX_SEASON} seasons<br>ready to be discovered</p>
           </div>
           <button class="btn-spin text-xl mt-2" onclick={handleSpin}>
             🎲 Pick an Episode

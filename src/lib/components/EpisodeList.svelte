@@ -2,7 +2,7 @@
   import { episodeStore } from '$lib/stores/episode.svelte'
   import { seenStore } from '$lib/stores/seen.svelte'
   import EpisodeBadge from './EpisodeBadge.svelte'
-  import type { Episode } from '$lib/types'
+  import { MAX_SEASON, type Episode } from '$lib/types'
 
   let { episodes }: { episodes: Episode[] } = $props()
 
@@ -19,7 +19,7 @@
   const seasons = $derived(Object.keys(bySeason).map(Number).sort((a, b) => a - b))
 
   const jumpSeasons = $derived(
-    seasons.filter((s) => [1, 5, 10, 15, 20, 25, 28].includes(s))
+    seasons.filter((s) => [1, 5, 10, 15, 20, 25, MAX_SEASON].includes(s))
   )
 
   function jumpTo(season: number) {

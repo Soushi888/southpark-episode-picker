@@ -5931,6 +5931,32 @@
     ]
   },
   {
+    "id": "S24E01",
+    "season": 24,
+    "episode": 1,
+    "title": "The Pandemic Special",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-24-episode-1-the-pandemic-special",
+    "airDate": "2020-09-30",
+    "description": "Randy comes to terms with his role in the COVID-19 outbreak as the on-going pandemic presents continued challenges to the citizens of South Park.",
+    "characters": [],
+    "tags": [
+      "movie-length"
+    ]
+  },
+  {
+    "id": "S24E02",
+    "season": 24,
+    "episode": 2,
+    "title": "South ParQ Vaccination Special",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-24-episode-2-south-parq-vaccination-special",
+    "airDate": "2021-03-10",
+    "description": "The citizens of South ParQ are clamoring for the COVID-19 vaccine. A hilarious new militant group tries to stop the boys from getting their teacher vaccinated.",
+    "characters": [],
+    "tags": [
+      "movie-length"
+    ]
+  },
+  {
     "id": "S24E03",
     "season": 24,
     "episode": 3,
@@ -6212,6 +6238,74 @@
     "watchUrl": "https://www.wcoflix.tv/south-park-season-28-episode-5-the-crap-out",
     "airDate": "2025-12-10",
     "description": "Satan's due, Stan's praying, and only a Christmas miracle can deliver the Antichrist on time.",
+    "characters": [],
+    "tags": [
+      "season-finale"
+    ]
+  },
+  {
+    "id": "S29E01",
+    "season": 29,
+    "episode": 1,
+    "title": "South American Biker Gangs",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-29-episode-1-south-american-biker-gangs",
+    "airDate": "2026-09-16",
+    "description": "When e-bikes arrive in South America, the boys take over the streets and the parents of South America can hardly recognize South America.",
+    "characters": [],
+    "tags": []
+  },
+  {
+    "id": "S29E02",
+    "season": 29,
+    "episode": 2,
+    "title": "Billionaire Weenietown",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-29-episode-2-billionaire-weenietown",
+    "airDate": "2026-09-30",
+    "description": "Butters is unhappy with the data centers that the billionaires are building in our backyards.",
+    "characters": [],
+    "tags": []
+  },
+  {
+    "id": "S29E03",
+    "season": 29,
+    "episode": 3,
+    "title": "You Like That on Your Face",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-29-episode-3-you-like-that-on-your-face",
+    "airDate": "2026-10-14",
+    "description": "When aura battles take over South America, Kyle tries to help his little brother not be cringe.",
+    "characters": [],
+    "tags": []
+  },
+  {
+    "id": "S29E04",
+    "season": 29,
+    "episode": 4,
+    "title": "Guinea Pig on a Stick",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-29-episode-4-guinea-pig-on-a-stick",
+    "airDate": "2026-10-28",
+    "description": "When South America's beef becomes highly prized and sought after, the four boys fight to keep it in local hands.",
+    "characters": [],
+    "tags": []
+  },
+  {
+    "id": "S29E05",
+    "season": 29,
+    "episode": 5,
+    "title": "We Be Clubbin'",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-29-episode-5-we-be-clubbin",
+    "airDate": "2026-11-11",
+    "description": "When club sports take over Craig's afternoons and weekends, Tweek signs up to spend more time with him; soon his whole family struggles to keep up.",
+    "characters": [],
+    "tags": []
+  },
+  {
+    "id": "S29E06",
+    "season": 29,
+    "episode": 6,
+    "title": "City Endings",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-29-episode-6-city-endings",
+    "airDate": "2026-11-25",
+    "description": "When mysterious power outages strike South America, the townspeople fear Chinese cyberattacks; it's up to the boys to discover what's really going on.",
     "characters": [],
     "tags": [
       "season-finale"
