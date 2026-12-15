@@ -5914,7 +5914,7 @@
     "season": 23,
     "episode": 10,
     "title": "Christmas Snow",
-    "watchUrl": "https://www.wcoflix.tv/south-park-season-23-episode-10-christmas-snow",
+    "watchUrl": "https://www.wcoflix.tv/south-park-season-season-23-episode-10-christmas-snow",
     "airDate": "2019-12-11",
     "description": "It's a bleak Christmas Season in South Park this year and it's all Santa's fault. He is single handedly stealing the joy from the holiday. The town just wants their Christmas Spirit back but that will take a Christmas miracle.",
     "characters": [
@@ -5935,7 +5935,7 @@
     "season": 24,
     "episode": 1,
     "title": "The Pandemic Special",
-    "watchUrl": "https://www.wcoflix.tv/south-park-season-24-episode-1-the-pandemic-special",
+    "watchUrl": "https://www.wcoflix.tv/south-park-special-the-pandemic-special",
     "airDate": "2020-09-30",
     "description": "Randy comes to terms with his role in the COVID-19 outbreak as the on-going pandemic presents continued challenges to the citizens of South Park.",
     "characters": [],
@@ -5948,7 +5948,7 @@
     "season": 24,
     "episode": 2,
     "title": "South ParQ Vaccination Special",
-    "watchUrl": "https://www.wcoflix.tv/south-park-season-24-episode-2-south-parq-vaccination-special",
+    "watchUrl": "https://www.wcoflix.tv/south-park-special-south-parq-vaccination-special",
     "airDate": "2021-03-10",
     "description": "The citizens of South ParQ are clamoring for the COVID-19 vaccine. A hilarious new militant group tries to stop the boys from getting their teacher vaccinated.",
     "characters": [],
@@ -5965,7 +5965,19 @@
     "airDate": "",
     "description": "",
     "characters": [],
+    "tags": []
+  },
+  {
+    "id": "S24E04",
+    "season": 24,
+    "episode": 4,
+    "title": "Post Covid: The Return of Covid",
+    "watchUrl": "https://www.wcoflix.tv/south-park-post-covid",
+    "airDate": "2021-12-16",
+    "description": "If Stan, Kyle and Cartman could just work together, they could go back in time to make sure COVID never happened and save Kenny's life.",
+    "characters": [],
     "tags": [
+      "movie-length",
       "season-finale"
     ]
   },
@@ -6054,7 +6066,33 @@
     "description": "Butters is shocked to learn that people in South Park don't understand what St. Patrick's Day is really about.",
     "characters": [],
     "tags": [
-      "holiday",
+      "holiday"
+    ]
+  },
+  {
+    "id": "S25E07",
+    "season": 25,
+    "episode": 7,
+    "title": "The Streaming Wars",
+    "watchUrl": "https://www.wcoflix.tv/south-park-streaming-wars",
+    "airDate": "2022-06-01",
+    "description": "Cartman locks horns with his mom in a battle of wills while an epic conflict unfolds that threatens South Park's very existence.",
+    "characters": [],
+    "tags": [
+      "movie-length"
+    ]
+  },
+  {
+    "id": "S25E08",
+    "season": 25,
+    "episode": 8,
+    "title": "The Streaming Wars Part 2",
+    "watchUrl": "https://www.wcoflix.tv/south-park-streaming-wars-part-2",
+    "airDate": "2022-07-13",
+    "description": "A drought has brought the town of South Park to the brink of disaster.",
+    "characters": [],
+    "tags": [
+      "movie-length",
       "season-finale"
     ]
   },
@@ -6125,7 +6163,46 @@
     "description": "Spring Break is an excuse for Garrison to jump back into his former depraved lifestyle.",
     "characters": [],
     "tags": [
-      "garrison-centric",
+      "garrison-centric"
+    ]
+  },
+  {
+    "id": "S26E07",
+    "season": 26,
+    "episode": 7,
+    "title": "Joining the Panderverse",
+    "watchUrl": "https://www.wcoflix.tv/south-park-joining-the-panderverse",
+    "airDate": "2023-10-27",
+    "description": "Cartman's deeply disturbing dreams portend the end of the life he knows and loves. The adults in South Park are also wrestling with their life decisions as the advent of AI is turning their world upside down.",
+    "characters": [],
+    "tags": [
+      "movie-length"
+    ]
+  },
+  {
+    "id": "S26E08",
+    "season": 26,
+    "episode": 8,
+    "title": "Not Suitable for Children",
+    "watchUrl": "https://www.wcoflix.tv/south-park-not-suitable-for-children",
+    "airDate": "2023-12-20",
+    "description": "After it's discovered that a teacher at South Park Elementary has an OnlyFans page, Randy is compelled to take a closer look at the seedy underbelly of the world of on-line influencers.",
+    "characters": [],
+    "tags": [
+      "movie-length"
+    ]
+  },
+  {
+    "id": "S26E09",
+    "season": 26,
+    "episode": 9,
+    "title": "The End of Obesity",
+    "watchUrl": "https://www.wcoflix.tv/south-park-the-end-of-obesity",
+    "airDate": "2024-05-24",
+    "description": "When Cartman is denied access to life-changing weight-loss medicine, the kids jump into action.",
+    "characters": [],
+    "tags": [
+      "movie-length",
       "season-finale"
     ]
   },
