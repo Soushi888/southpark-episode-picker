@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import { page } from '$app/stores'
-  import { replaceState } from '$app/navigation'
+  import { pushState, replaceState } from '$app/navigation'
   import { episodeStore } from '$lib/stores/episode.svelte'
   import { filterStore } from '$lib/stores/filters.svelte'
   import { pickEpisode } from '$lib/picker'
@@ -37,12 +37,28 @@
     setTimeout(() => { ready = true }, 0)
   })
 
+  function episodeIdInLocation(): string | null {
+    return new URL(window.location.href).searchParams.get('ep')
+  }
+
+  // A new episode gets its own history entry, so the browser's Back and Forward
+  // walk between picks; a filter change only rewrites the current entry.
   $effect(() => {
     if (!ready) return
-    const encoded = encodeFilters(filterStore.state, episodeStore.current?.id ?? null)
-    const url = new URL(window.location.href)
-    replaceState(encoded ? `${url.pathname}${encoded}` : url.pathname, {})
+    const id = episodeStore.current?.id ?? null
+    const encoded = encodeFilters(filterStore.state, id)
+    const { pathname } = window.location
+    const target = encoded ? `${pathname}${encoded}` : pathname
+    if (id !== null && id !== episodeIdInLocation()) pushState(target, {})
+    else replaceState(target, {})
   })
+
+  // SvelteKit's shallow entries remember the page URL from before the push, so
+  // `$page.url` is stale on Back: read the restored entry from `location` instead.
+  function handlePopState() {
+    const id = episodeIdInLocation()
+    episodeStore.current = id ? (allEpisodes.find((e) => e.id === id) ?? null) : null
+  }
 
   function handleSpin() {
     if (filterStore.filtered.length === 0 || episodeStore.spinning) return
@@ -63,7 +79,7 @@
   }
 </script>
 
-<svelte:window onkeydown={handleKeydown} onscroll={onScroll} />
+<svelte:window onkeydown={handleKeydown} onscroll={onScroll} onpopstate={handlePopState} />
 
 <main class="min-h-screen px-4 pt-10 pb-48">
   <header class="text-center select-none mb-10">
